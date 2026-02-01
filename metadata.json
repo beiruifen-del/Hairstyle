@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI 虚拟美发沙龙 (AI Virtual Hair Salon)",
+  "description": "一个基于 Gemini AI 的实时虚拟发型试戴工具，支持多样化的发型、颜色选择、刘海切换及蓬松度调节，为您提供最自然的试戴体验。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
